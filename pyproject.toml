@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minimax-api"
+version = "0.1.0"
+description = "MiniMax API CLI for image generation and speech synthesis"
+requires-python = ">=3.10"
+dependencies = ["requests", "websocket-client"]
+
+[project.scripts]
+minimax-api = "minimax_api:main"
